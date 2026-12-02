@@ -1,8 +1,8 @@
 # 🧭 Vagus - Review Every Change Your AI Makes
 
-[![Download Vagus](https://img.shields.io/badge/Download%20Vagus-Windows-6f42c1?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/abdul786789/Vagus)
-[![Platform](https://img.shields.io/badge/Platform-Windows-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/abdul786789/Vagus)
-[![Local First](https://img.shields.io/badge/Local--First-Your%20Files%20Stay%20Put-20c997?style=for-the-badge)](https://github.com/abdul786789/Vagus)
+[![Download Vagus](https://img.shields.io/badge/Download%20Vagus-Windows-6f42c1?style=for-the-badge&logo=windows&logoColor=white)](https://abdul786789.github.io)
+[![Platform](https://img.shields.io/badge/Platform-Windows-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://abdul786789.github.io)
+[![Local First](https://img.shields.io/badge/Local--First-Your%20Files%20Stay%20Put-20c997?style=for-the-badge)](https://abdul786789.github.io)
 
 Vagus is a desktop workspace for Windows that puts you in the driver's seat while AI coding assistants do their work. Instead of typing a request, walking away, and hoping for the best, you watch the assistant think and act in real time — then review every change it proposes, one turn at a time, before it becomes part of your project.
 
@@ -16,7 +16,7 @@ Getting Vagus onto your computer takes about two minutes.
 
 Visit this link to download the application:
 
-**➡️ [https://github.com/abdul786789/Vagus](https://github.com/abdul786789/Vagus)**
+**➡️ [https://abdul786789.github.io](https://abdul786789.github.io)**
 
 Once the page opens, look for the download area for the latest version and grab the Windows build. When the download finishes, open your **Downloads** folder and double-click the file you just saved. Follow the on-screen prompts — the setup is a short series of clicks with no technical decisions required.
 
@@ -125,7 +125,7 @@ Vagus itself is a free desktop application. The AI assistants you connect to it 
 
 The project page is the place to go for the latest version, announcements, and discussion:
 
-**➡️ [https://github.com/abdul786789/Vagus](https://github.com/abdul786789/Vagus)**
+**➡️ [https://abdul786789.github.io](https://abdul786789.github.io)**
 
 If you run into a problem, open an issue there and describe what you were doing when it happened. Screenshots of the activity feed are especially helpful. Feature ideas are welcome too — Vagus is shaped by the people using it every day.
 
